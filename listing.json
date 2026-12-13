@@ -1,0 +1,86 @@
+{
+  "name": "cvtailor",
+  "displayName": "Resume Optimizer & JD Match · CVTailor",
+  "displayNameShort": "Resume Optimizer · CVTailor",
+  "displayNameZh": "简历优化与JD岗位匹配 · CVTailor",
+  "displayNameMiniZh": "简历优化·CVTailor",
+  "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.",
+  "descriptionZh": "简历优化与JD岗位匹配：把简历和岗位描述逐条对照，标出每项要求的证据句和缺失项，给出不编造经历的简历修改建议，并以修订形式写回你的 Word 简历；简历在本机解析。",
+  "capabilities": [
+    "Break a job description into skills, certificates, experience and duties",
+    "Show the resume sentence that proves each requirement, or mark it missing",
+    "Suggest edits and flag the ones that need your real experience",
+    "Write edits into your own Word resume as tracked changes",
+    "Parsed on your computer; name and phone masked before AI"
+  ],
+  "capabilitiesZh": [
+    "把岗位 JD 拆成技能、证书、资历和职责",
+    "逐条找出简历里的证据句，没有就标为缺失",
+    "给出修改建议，并标出需要你补充真实经历的条目",
+    "改写以修订形式写回你的 Word 简历，逐条接受",
+    "简历在本机解析，交给模型前姓名电话等先打码"
+  ],
+  "keywords": [
+    "简历优化",
+    "JD岗位匹配",
+    "岗位匹配",
+    "简历修改",
+    "改简历",
+    "简历关键词",
+    "岗位描述",
+    "resume optimizer",
+    "jd match",
+    "resume",
+    "cv",
+    "job description",
+    "ats",
+    "resume tailoring",
+    "job search",
+    "keyword match",
+    "interview",
+    "deepseek",
+    "mcp",
+    "cvtailor",
+    "简历",
+    "求职",
+    "JD匹配",
+    "Jobscan"
+  ],
+  "coreTerms": [
+    "resume"
+  ],
+  "githubTopics": [
+    "resume",
+    "cv",
+    "ats",
+    "job-search",
+    "job-description",
+    "resume-tailoring",
+    "career",
+    "keyword-matching",
+    "docx",
+    "word",
+    "hiring",
+    "jobs",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/cvtailor.html",
+  "repository": "https://github.com/zhiyuanvision-lang/resume-optimizer-jd-match-cvtailor",
+  "packageNames": {
+    "harness": "dsh-resume-optimizer-jd-match-cvtailor",
+    "mcp": "resume-optimizer-jd-match-cvtailor-mcp"
+  },
+  "category": "productivity"
+}

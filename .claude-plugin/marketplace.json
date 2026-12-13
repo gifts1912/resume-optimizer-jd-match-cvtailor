@@ -1,0 +1,46 @@
+{
+  "name": "cvtailor-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "cvtailor",
+      "source": "./packages/claude-plugin",
+      "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "productivity",
+      "homepage": "https://zhiyuanv.com/cvtailor.html",
+      "repository": "https://github.com/zhiyuanvision-lang/resume-optimizer-jd-match-cvtailor",
+      "keywords": [
+        "简历优化",
+        "JD岗位匹配",
+        "岗位匹配",
+        "简历修改",
+        "改简历",
+        "简历关键词",
+        "岗位描述",
+        "resume optimizer",
+        "jd match",
+        "resume",
+        "cv",
+        "job description",
+        "ats",
+        "resume tailoring",
+        "job search",
+        "keyword match",
+        "interview",
+        "deepseek",
+        "cvtailor",
+        "简历"
+      ]
+    }
+  ]
+}

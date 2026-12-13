@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="cvtailorBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="cvtailorCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#cvtailorBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <rect x="56" y="36" width="144" height="184" rx="12" fill="url(#cvtailorCard)"/>
+  <circle cx="92" cy="74" r="18" fill="#FDBA74"/>
+  <rect x="118" y="64" width="62" height="9" rx="4.5" fill="#9A3412"/>
+  <rect x="118" y="80" width="44" height="7" rx="3.5" fill="#94A3B8"/>
+  <path d="M74 124 l6 6 l11 -13" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="102" y="120" width="78" height="8" rx="4" fill="#94A3B8"/>
+  <path d="M74 154 l6 6 l11 -13" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="102" y="150" width="78" height="8" rx="4" fill="#94A3B8"/>
+  <circle cx="82" cy="184" r="8" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <rect x="102" y="180" width="56" height="8" rx="4" fill="#94A3B8"/>
+</svg>

@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.3 (2026-12-17)
+
+- Update public repository and issue tracker links to `https://github.com/gifts1912`.
+
+- Free for your first 5 jobs, without sign-in. One use is one resume matched with one job description; the same pair within two hours is the same use; the built-in example never counts.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards.
+- Fixed: `cvtailor install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+- Fixed: `cvtailor serve <folder>` uses that folder, and a missing folder is reported instead of ignored.
+
 ## 0.1.1 (2026-12-14)
 
 - Pro is now a subscription: ¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers. Cancel any time. Earlier one-time purchases remain valid forever. The trial without an account is gone.

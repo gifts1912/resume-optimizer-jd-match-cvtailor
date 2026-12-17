@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/cvtailor",
   "title": "Resume Optimizer & JD Match · CVTailor",
   "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://zhiyuanv.com/cvtailor.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/CVTailor",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "resume-optimizer-jd-match-cvtailor-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "transport": {
         "type": "stdio"
       },

@@ -6,6 +6,7 @@
   "displayNameMiniZh": "简历优化·CVTailor",
   "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.",
   "descriptionZh": "简历优化与JD岗位匹配：把简历和岗位描述逐条对照，标出每项要求的证据句和缺失项，给出不编造经历的简历修改建议，并以修订形式写回你的 Word 简历；简历在本机解析。",
+  "githubDescription": "Resume optimizer & JD match plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 简历优化与JD岗位匹配插件：compare your resume with a job description line by line, show evidence or mark gaps, write edits to Word as tracked changes.",
   "capabilities": [
     "Break a job description into skills, certificates, experience and duties",
     "Show the resume sentence that proves each requirement, or mark it missing",

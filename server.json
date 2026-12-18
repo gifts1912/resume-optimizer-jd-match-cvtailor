@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/cvtailor",
   "title": "Resume Optimizer & JD Match · CVTailor",
-  "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the.",
-  "version": "0.1.4",
+  "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show gaps.",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/cvtailor.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "resume-optimizer-jd-match-cvtailor-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

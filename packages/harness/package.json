@@ -1,8 +1,13 @@
 {
   "name": "dsh-resume-optimizer-jd-match-cvtailor",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.",
   "homepage": "https://zhiyuanv.com/cvtailor.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor.git",
+    "directory": "packages/harness"
+  },
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
   "license": "MIT",
   "keywords": [

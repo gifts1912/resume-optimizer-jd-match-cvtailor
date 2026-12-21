@@ -1,6 +1,6 @@
 # Resume Optimizer & JD Match · CVTailor
 
-Resume optimizer and JD match: compare your resume with a job description line by line, show the proof for each requirement or mark it missing, and suggest edits that never invent experience, as tracked changes in your Word file.
+Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file.
 
 ## MCP configuration
 

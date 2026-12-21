@@ -2,24 +2,40 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Word resumes: text inside text boxes, tables and links is now edited like any other text. Most resume templates are laid out in text boxes, which used to be skipped. Text boxes are read in the order you see on the page, so each section keeps its own content.
+- PDF resumes: two-column layouts are read left column first and then right, dates aligned to the right no longer count as a column, and words split at a line end are joined.
+- Job descriptions: many more ways of writing section titles are recognised, in Chinese and English. Benefits and company introductions no longer turn into requirements, and a degree and a number of years in one line become two items.
+- Skills: about 2,500 more technical terms and their other spellings are recognised (from the MIT-licensed MIND Tech Ontology).
+- Degrees are compared by level: a master's degree satisfies "bachelor's or above". English words match across plural and tense.
+- Privacy: many more ways of writing personal data are masked before anything reaches your model: rare Chinese surnames, minority names (X·Y), English names such as O'Brien or “Smith, Jane”, referees and contacts, full-width and oddly spaced phone numbers, international numbers, passport numbers, birthdays without a label, personal domains.
+- Privacy: resume file names and folders (often “name-job-phone.docx”) no longer appear in anything the model gets back, including errors and the list of recent comparisons.
+- Panel: “See the text your model gets” shows the masked resume and job description. Detection is rule-based and cannot catch everything, so you can check before your model starts.
+- Edits are checked for more kinds of invented facts: 三成, 翻倍, 十余人, “zero downtime”, well-known companies, degrees, awards, job titles and rankings. The same figure written another way (30% and 三成, 12,000,000 and 1200 万, doubled and 100%) is accepted.
+- English resumes get English placeholders (“[To add: …]”), English file names and English messages throughout.
+- Panel: edits are shown word by word like tracked changes, an edit can be copied with one click, buttons show progress and cannot be pressed twice, a file opened in DeepSeek Harness is already selected, and the panel fits a very narrow sidebar and the dark theme.
+- Fixed: after choosing a file in the workspace, a file uploaded later was ignored.
+- Fixed: a damaged file, or a picture renamed to .pdf, was reported as "PDF is not supported". The message now says what is wrong and what to do.
+- Fixed: times in the list of recent comparisons, in the evidence table and on tracked changes were in UTC. They are now your local time.
+- Saved comparisons can only be read by your own user account on this computer.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-19)
 

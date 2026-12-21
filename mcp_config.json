@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "resume-optimizer-jd-match-cvtailor-mcp@0.1.6",
+        "resume-optimizer-jd-match-cvtailor-mcp@0.1.7",
         "mcp"
       ]
     }

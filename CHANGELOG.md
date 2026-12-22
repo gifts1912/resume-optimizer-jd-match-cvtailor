@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Free use no longer runs out: matching every requirement, the gaps and the evidence table are unlimited, and each resume and job gets 3 free edits, shown before and after. More edits and exporting to Word need Pro. The page and every tool say how many free edits are left.
+- The built-in example is free throughout, including confirming verdicts, removing edits and the export.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.1.10 (2026-12-21)
 
 - On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.

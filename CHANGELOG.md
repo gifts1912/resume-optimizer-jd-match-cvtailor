@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.12 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.1.11 (2026-12-22)
 
 - Free use no longer runs out: matching every requirement, the gaps and the evidence table are unlimited, and each resume and job gets 3 free edits, shown before and after. More edits and exporting to Word need Pro. The page and every tool say how many free edits are left.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.17 (2026-12-24)
+
+- In DeepSeek Harness, when a conversation reaches the paid step, the payment page now opens beside the chat on that same piece of work, and the answer ends with the price and a link to it. Before, the answer only named a command to run.
+- When the free edits are used, the answer ends with a link to finish the résumé; after paying, the work goes on from there.
+
 ## 0.1.16 (2026-12-23)
 
 - Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.

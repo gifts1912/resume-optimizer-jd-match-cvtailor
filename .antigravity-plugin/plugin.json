@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "cvtailor",
   "displayName": "Resume Optimizer & JD Match · CVTailor",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "description": "Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

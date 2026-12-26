@@ -1,6 +1,6 @@
 {
   "name": "dsh-resume-optimizer-jd-match-cvtailor",
-  "version": "0.1.18",
+  "version": "0.1.20",
   "description": "Resume optimizer and JD match: check your resume against a job description line by line, see proof or gaps, and get edits as tracked changes in your Word file.",
   "homepage": "https://zhiyuanv.com/cvtailor.html",
   "repository": {

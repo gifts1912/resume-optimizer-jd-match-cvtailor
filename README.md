@@ -2,6 +2,8 @@
 
 Resume optimizer and JD match: tailor your Word resume (.docx) line by line against a job description for ATS keyword match, see proof or gaps without fabricated claims, and write tracked changes locally.
 
+![CVTailor Live UI Demo](https://www.zhiyuanv.com/gifs/demo-cvtailor-en.gif)
+
 ## Features
 
 - Break a job description into skills, certificates, experience and duties
@@ -13,6 +15,8 @@ Resume optimizer and JD match: tailor your Word resume (.docx) line by line agai
 # 简历优化与JD岗位匹配 · CVTailor
 
 把简历和岗位描述（JD）逐条对照：每条要求在简历里找出能证明它的原句，或标为“只有关键词”“缺失”；改写建议只重组你已经写过的事实，以修订的形式写回你自己的 Word 简历，在 Word / WPS 里逐条接受或拒绝。匹配分只作参考，以逐条证据为准。
+
+![简历优化·CVTailor 真实界面演示](https://www.zhiyuanv.com/gifs/demo-cvtailor-zh.gif)
 
 ## 能做什么
 

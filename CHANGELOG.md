@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.25 - 2026-12-30
+
+- Wait for the local panel link on cold starts and show a fallback when it is unavailable.
+
 ## 0.1.24 (2026-12-30)
 
 - Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
